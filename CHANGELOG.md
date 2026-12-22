@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- subscriptions improvements batch 3
+## Sprint 5043 (2026-12-22 07:59)
+- feather wand: recommendations service hardening
+- Retry policy aligned with platform defaults
