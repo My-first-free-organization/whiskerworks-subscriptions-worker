@@ -9,7 +9,7 @@ export interface FeatherWandRequest {
 
 export class FeatherWandService {
   private readonly log = new Logger('feather-wand');
-  private readonly maxRetries = 6;
+  private readonly maxRetries = 3;
 
   async handle(req: FeatherWandRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
